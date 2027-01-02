@@ -52,7 +52,7 @@
 ```javascript
 const hema sree = {
     pronouns: "She/Her",
-    location: "India 🇮🇳",
+    location: "India",
     learning: ["MERN Stack", "System Design"],
     interests: ["Problem Solving", "Web Development", "AI/ML"],
     motto: "Dreaming in code, debugging in reality ^_^",
